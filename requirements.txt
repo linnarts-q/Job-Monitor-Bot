@@ -1,0 +1,4 @@
+pymongo
+Playwright
+chromium
+httpx
